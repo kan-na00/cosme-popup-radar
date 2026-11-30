@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T02:46:33.385Z",
+  "updatedAt": "2026-11-30T03:06:57.144Z",
   "events": [
     {
       "id": "prt-kanebo-パラリンアート-私を動かす-光-と-色彩-障がい者アートコンテスト-作品募集開始-東京-2026-11-01",
@@ -107,74 +107,6 @@
       "hasGift": true,
       "hasGame": true,
       "collectedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "prt-フランスno-1-フレグランスブランド-adopt-が贈る-小さなフレンチクリスマス-有楽町マルイに日本初期間限定ポップアップストアが登場-有楽町-2026-1",
-      "title": "フランスNo.1*フレグランスブランド「Adopt」が贈る、小さなフレンチクリスマス！有楽町マルイに日本初期間限定ポップアップストアが登場",
-      "brand": "株式会社 Delight Trading",
-      "types": [
-        "popup",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "有楽町",
-      "venue": "有楽町マルイ1F",
-      "startDate": "2026-11-16",
-      "endDate": "2026-11-29",
-      "url": "https://prtimes.jp/main/html/rd/p/000000011.000143237.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/143237/11/143237-11-2f2596c31c83f4c2be1ed905bc09191e-3900x3900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "Bonjour, Christmas！ 今年のホリデーシーズン、フランスNo.1*フレグランスブランド「Adopt（アドプト）」が、有楽町マルイにちょっぴりフレンチなクリスマスをお届けします。 11月16日（月）から29…",
-      "freeSample": false,
-      "hasGift": true,
-      "hasGame": false,
-      "collectedAt": "2026-11-04T00:00:00.000Z"
-    },
-    {
-      "id": "prt-韓国の-今-と出会う-ワクワクの12日間-k-beauty-pop-up-studio-seoul-が東京-木場に登場-渋谷-2026-11-18",
-      "title": "韓国の“今”と出会う、ワクワクの12日間！K-Beauty POP-UP「STUDIO SEOUL」が東京・木場に登場！",
-      "brand": "一般社団法人韓国化粧品協会",
-      "types": [
-        "popup",
-        "free_sample",
-        "minigame",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "渋谷",
-      "venue": "にてご案内いたします",
-      "startDate": "2026-11-18",
-      "endDate": "2026-11-29",
-      "url": "https://prtimes.jp/main/html/rd/p/000000008.000122777.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/122777/8/122777-8-675f8c9f9f9f906c29b689835e14fc97-1920x1080.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "一般社団法人韓国化粧品協会とメディブリッジ株式会社は、2026年11月18日（水）から11月29日（日）までの12日間、東京都江東区のイトーヨーカドー木場店にて、韓国のビューティーとライフスタイルを楽しめる期間限定POP…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": true,
-      "collectedAt": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "id": "prt-katan-alpha-drive-one-sangwon-渋谷modiに期間限定pop-up-storeが登場-11月20日-金-より開催-渋谷-2026-1",
-      "title": "KATAN × ALPHA DRIVE ONE 『SANGWON』、渋谷MODIに期間限定POP-UP STOREが登場！11月20日（金）より開催",
-      "brand": "株式会社Hello Venus",
-      "types": [
-        "minigame",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "渋谷",
-      "venue": "渋谷MODIの館",
-      "startDate": "2026-11-20",
-      "endDate": "2026-11-29",
-      "url": "https://prtimes.jp/main/html/rd/p/000000014.000096848.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/96848/14/96848-14-e28d595cfde4d2c031a6467a8ba629e7-1200x900.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "KATAN、新ヘアケアシリーズ「SURUN TO MILK」の世界観を体感できるPOP-UP STOREを渋谷MODIで開催！ 黒と白、2つの世界観を表現した特別空間。撮影衣装の展示や限定フォトカードなど、ファン必見の企…",
-      "freeSample": false,
-      "hasGift": true,
-      "hasGame": true,
-      "collectedAt": "2026-11-16T00:00:00.000Z"
     },
     {
       "id": "prt-キャンメイク-新宿マルイ-本館b1f-plaza-tokyo-新宿店-にかわいい-世界観がぎゅっと詰まった常設スペース-canmake-market-が2026",
