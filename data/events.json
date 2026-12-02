@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T10:21:23.698Z",
+  "updatedAt": "2026-12-02T17:13:02.218Z",
   "events": [
     {
       "id": "prt-木漏れ日をイメージした温かい光に包まれる-クリスマス-エリア-が初登場ラグジュアリーホテルのクリスマスホリデー-六本木-2026-11-07",
@@ -115,31 +115,6 @@
       "collectedAt": "2026-11-20T00:00:00.000Z"
     },
     {
-      "id": "prt-サロン発ヘアケアブランド-つるりんちょ-cosme-tokyoで自分の髪で試すきっかけになる7日間のポップアップ開催-原宿-2026-11-25",
-      "title": "サロン発ヘアケアブランド「つるりんちょ。」@cosme TOKYOで自分の髪で試すきっかけになる7日間のポップアップ開催",
-      "brand": "株式会社髪にドラマを",
-      "types": [
-        "popup",
-        "free_sample",
-        "minigame",
-        "gift",
-        "workshop"
-      ],
-      "prefecture": "東京",
-      "area": "原宿",
-      "venue": "原宿",
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-01",
-      "url": "https://prtimes.jp/main/html/rd/p/000000020.000168683.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/168683/20/168683-20-0839b3e5f518662dc0836eac4392d733-3825x2550.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "株式会社髪にドラマを（本社：大阪府大阪市阿倍野区、代表取締役：川畑賢太）は、2026年11月25日（水）から12月1日（火）までの7日間、東京・原宿の@cosme TOKYO 2F ポップアップスペースにて、「髪にドラマ…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": true,
-      "collectedAt": "2026-11-26T00:00:00.000Z"
-    },
-    {
       "id": "prt-開催決定-韓国発ec-w-concept-が11月26日-木-より11日間-渋谷にて過去最大級のpop-up-wonderful-holidays-from-s",
       "title": "【開催決定】韓国発EC「W CONCEPT」が11月26日(木)より11日間、渋谷にて過去最大級のPOP-UP「WONDERFUL HOLIDAYS FROM SEOUL」を開催",
       "brand": "W Concept Korea Co., Ltd.",
@@ -208,6 +183,29 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-11-18T00:00:00.000Z"
+    },
+    {
+      "id": "prt-速報-韓国発ファッションプラットフォーム-w-concept-渋谷popupが連日大盛況-88以上のk-ブランドが集結-週末もオープン前から長蛇の列-12月6日",
+      "title": "【速報】韓国発ファッションプラットフォーム「W CONCEPT」渋谷POPUPが連日大盛況！88以上のK-ブランドが集結、週末もオープン前から長蛇の列＜12月6日（日）まで開催＞",
+      "brand": "W Concept Korea Co., Ltd.",
+      "types": [
+        "popup",
+        "novelty",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "渋谷",
+      "venue": "渋谷",
+      "startDate": "2026-11-26",
+      "endDate": "2026-12-06",
+      "url": "https://prtimes.jp/main/html/rd/p/000000004.000193747.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/193747/4/193747-4-7b2e0ea90de47a59a3286e7c1bb08d65-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "韓国発のファッション・ライフスタイルプラットフォーム「W CONCEPT（ダブリューコンセプト）」は、2026年11月26日（木）より渋谷・MEDIA DEPARTMENT TOKYOにて開催中のPOPUP STORE『…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-02T00:00:00.000Z"
     },
     {
       "id": "prt-spa-laqua-スパ-ラクーア-wonjungyo-ウォンジョンヨ-きらめくクリスマスに-コラボイベント開催-ヘアもメイクも楽しむ-特別な美容体験をお届け-",
@@ -303,6 +301,27 @@
       "collectedAt": "2026-11-20T00:00:00.000Z"
     },
     {
+      "id": "prt-damdam-日本の手仕事と香りの記憶を辿るギャラリーイベント-damdam-atelier-vol-9-を代-木八幡-sanva-refreshment-co",
+      "title": "【DAMDAM】日本の手仕事と香りの記憶を辿るギャラリーイベント「DAMDAM [Atelier] vol.9」を代々木八幡・Sanva Refreshment Complexにて開催",
+      "brand": "株式会社SEVEN DAYS",
+      "types": [
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "渋谷",
+      "venue": "渋谷",
+      "startDate": "2026-12-03",
+      "endDate": "2026-12-09",
+      "url": "https://prtimes.jp/main/html/rd/p/000000028.000069999.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/69999/28/69999-28-4c9e4efaedb63b45e8d9d8e0e63e493b-3900x2194.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "日本発のクリーンビューティーブランド「DAMDAM（ダムダム）」（運営：株式会社SEVEN DAYS、本社：東京都港区）は、日本の職人や作家との協業を通して手仕事の美しさと、まだ知られざる日本の魅力を発信するギャラリーイ…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
       "id": "prt-ベースメイクブランド-vim-beauty-ィムビューティー-が-cosme-tokyoにて期間限定popupを開催-渋谷-2026-12-09",
       "title": "ベースメイクブランド「vim BEAUTY（ヴィムビューティー）」が、@cosme TOKYOにて期間限定POPUPを開催！",
       "brand": "株式会社Direct Tech",
@@ -349,6 +368,30 @@
       "hasGift": true,
       "hasGame": true,
       "collectedAt": "2026-11-23T00:00:00.000Z"
+    },
+    {
+      "id": "prt-vim-beauty-ィムビューティー-2026年ホリデーコフレ-reflect-your-light-box-が12月9日-水-から数量限定で登場-渋谷-20",
+      "title": "＜ vim BEAUTY(ヴィムビューティー)＞2026年ホリデーコフレ「Reflect Your Light Box」が12月9日（水）から数量限定で登場！",
+      "brand": "株式会社Direct Tech",
+      "types": [
+        "popup",
+        "free_sample",
+        "novelty",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "渋谷",
+      "venue": "渋谷",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
+      "url": "https://prtimes.jp/main/html/rd/p/000000237.000054399.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/54399/237/54399-237-69212f404c172a99cf2ea9c39f66914c-900x600.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "BRANDING PRODUCE COMPANYである株式会社Direct Tech（本社：東京都渋谷区、代表取締役社長：井上 信太郎、以下Direct Tech）は、メイクアップクリエイター“マリリン”との協働プロデュ…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-02T00:00:00.000Z"
     },
     {
       "id": "prt-the-japan-beauty-runway-2027年4月24日-東京国際フォーラムで開催美容-ファッション-ダンスが融合-jbr-official-mod",
