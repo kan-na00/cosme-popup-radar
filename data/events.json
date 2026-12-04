@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-03T21:18:57.471Z",
+  "updatedAt": "2026-12-04T10:54:38.569Z",
   "events": [
+    {
+      "id": "prt-共感型セレクトコスメショップ-ショップイン-アトレ中野店-2026年12月9日-水-中野駅直結-アトレ中野-にオープン-キャンメイク-フルラインナップコーナーを",
+      "title": "共感型セレクトコスメショップ「ショップイン アトレ中野店」2026年12月9日（水）中野駅直結「アトレ中野」にオープン！「キャンメイク」フルラインナップコーナーを常設&オープン記念キャンペーンを実施",
+      "brand": "株式会社東京ドーム",
+      "types": [
+        "free_sample",
+        "novelty",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "恵比寿",
+      "venue": "を目指します",
+      "startDate": "2026-11-06",
+      "endDate": "2026-12-25",
+      "url": "https://prtimes.jp/main/html/rd/p/000000532.000077656.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/77656/532/77656-532-1400491386d44eef93df3284d6dc0cdf-3840x2160.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "株式会社東京ドーム（本社：東京都文京区、代表取締役社長：斎藤 裕）の流通事業として、関東・関西の都市型ショッピングセンターを中心に展開するセレクトコスメショップ「shop in（ショップイン）」は、2026年12月9日（…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-04T00:00:00.000Z"
+    },
     {
       "id": "prt-木漏れ日をイメージした温かい光に包まれる-クリスマス-エリア-が初登場ラグジュアリーホテルのクリスマスホリデー-六本木-2026-11-07",
       "title": "木漏れ日をイメージした温かい光に包まれる「クリスマス エリア」が初登場ラグジュアリーホテルのクリスマスホリデー",
@@ -44,29 +67,6 @@
       "hasGift": true,
       "hasGame": true,
       "collectedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "prt-キャンメイク-新宿マルイ-本館b1f-plaza-tokyo-新宿店-にかわいい-世界観がぎゅっと詰まった常設スペース-canmake-market-が2026",
-      "title": "【キャンメイク】新宿マルイ 本館B1F「PLAZA TOKYO+ 新宿店」にかわいい！世界観がぎゅっと詰まった常設スペース「CANMAKE MARKET」が2026年11月20日（金）オープン！",
-      "brand": "株式会社 井田ラボラトリーズ",
-      "types": [
-        "free_sample",
-        "novelty",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "新宿",
-      "venue": "イメージ 株式会社井田ラボラトリーズ",
-      "startDate": "2026-11-20",
-      "endDate": "2026-12-03",
-      "url": "https://prtimes.jp/main/html/rd/p/000000274.000019685.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/19685/274/19685-274-4c67452ec39ad824c626c57fc9094851-1193x960.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "※会場イメージ 株式会社井田ラボラトリーズ（本部：東京都千代田区、代表取締役社長：井田 仁祥）のメイクアップブランド「キャンメイク」は、 2026年11月20日（金）に新宿マルイ 本館（東京都新宿区）に出店する「PLAZ…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": false,
-      "collectedAt": "2026-11-19T00:00:00.000Z"
     },
     {
       "id": "prt-韓国コスメブランド-shionle-からコラボセット-宮川大聖-s-pick-がqoo10秋のメガ割で登場-宮川大聖と1対1でビデオ通話ができるチャンス-東京-",
@@ -185,30 +185,6 @@
       "collectedAt": "2026-11-12T00:00:00.000Z"
     },
     {
-      "id": "prt-コスメ欲-年に一度の大解放-通販-店舗の大型イベント-cosme-beauty-day-2026-本日から開催-東京-2026-12-01",
-      "title": "コスメ欲、年に一度の大解放！通販・店舗の大型イベント「@cosme BEAUTY DAY 2026」本日から開催！",
-      "brand": "株式会社アイスタイル",
-      "types": [
-        "free_sample",
-        "minigame",
-        "novelty",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "東京",
-      "venue": "「@cosme STORE」及び「東京小町」「シドニー」各店",
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-03",
-      "url": "https://prtimes.jp/main/html/rd/p/000000550.000005126.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/5126/550/5126-550-40e53aecd04b901c9543549780c3afbf-576x406.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "株式会社アイスタイル（代表取締役社長：遠藤 宗、以下 アイスタイル）は、本日2026年12月1日（火）12:00から12月3日（木）23:59まで、@cosmeの公式通販「@cosme SHOPPING」、@cosmeの…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": true,
-      "collectedAt": "2026-12-01T00:00:00.000Z"
-    },
-    {
       "id": "prt-electron-伊勢丹新宿店にてpop-up-shop開催決定-イベント特別キットや限定販売アイテムも登場-新宿-2026-12-02",
       "title": "〈ELECTRON〉伊勢丹新宿店にてPOP UP SHOP開催決定！イベント特別キットや限定販売アイテムも登場。",
       "brand": "有限会社GM corporation",
@@ -323,6 +299,53 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "prt-韓国no-1-ダーマコスメブランド-aestura-ホリデー限定パッケージの世界観を楽しめるpop-up-storeを渋谷ロフトで開催2026年12月11日-金",
+      "title": "韓国NO.1*ダーマコスメブランド「AESTURA」ホリデー限定パッケージの世界観を楽しめるPOP UP STOREを渋谷ロフトで開催2026年12月11日（金）～12月26日（土）期間限定オープン",
+      "brand": "アモーレパシフィックジャパン株式会社",
+      "types": [
+        "popup",
+        "free_sample",
+        "minigame",
+        "novelty",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "渋谷",
+      "venue": "渋谷ロフト店",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-26",
+      "url": "https://prtimes.jp/main/html/rd/p/000000050.000119328.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/119328/50/119328-50-b06c4bdb488bc1ddc02eb98d1a5955a0-754x422.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "アモーレパシフィックジャパン株式会社（所在地：東京都渋谷区）が展開する、韓国No.1*ダーマコスメブランド「AESTURA」は、2026年12月11日（金）から12月26日（土）までの期間、渋谷ロフト2階にてPOP UP…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": true,
+      "collectedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "prt-毎年人気の福袋企画や-新春セールを実施-六本木ヒルズのお正月2027-開催-六本木-2026-12-28",
+      "title": "毎年人気の福袋企画や、新春セールを実施「六本木ヒルズのお正月2027」開催",
+      "brand": "森ビル株式会社",
+      "types": [
+        "gift",
+        "workshop"
+      ],
+      "prefecture": "東京",
+      "area": "六本木",
+      "venue": "が人気商品を詰め合わせた「福袋」を販売します",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-11",
+      "url": "https://prtimes.jp/main/html/rd/p/000000457.000048109.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/48109/457/48109-457-3876cf90b64b7787c38e6298c18d2ce0-2384x1001.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "森ビル株式会社（東京都港区、代表取締役社長 向後 康弘）が運営する六本木ヒルズは、様々な企画で新年の始まりを祝う「六本木ヒルズのお正月 2027」を開催します。 2027年1月2日（土）、1月3日（日）には、毎年人気の「…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-04T00:00:00.000Z"
     },
     {
       "id": "prt-the-japan-beauty-runway-2027年4月24日-東京国際フォーラムで開催美容-ファッション-ダンスが融合-jbr-official-mod",
