@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T02:59:11.656Z",
+  "updatedAt": "2026-12-08T07:23:50.919Z",
   "events": [
     {
       "id": "prt-共感型セレクトコスメショップ-ショップイン-アトレ中野店-2026年12月9日-水-中野駅直結-アトレ中野-にオープン-キャンメイク-フルラインナップコーナーを",
@@ -161,6 +161,28 @@
       "collectedAt": "2026-12-02T00:00:00.000Z"
     },
     {
+      "id": "prt-tbcグループのグループ会社である台湾soci-worldが台北市に-s-bar-by-soci-第2号店を-2026年12月7日-オープン-新宿-2026-1",
+      "title": "TBCグループのグループ会社である台湾SOCIÉ WORLDが台北市に「S Bar by SOCIÉ」第2号店を 2026年12月7日 オープン！",
+      "brand": "TBCグループ株式会社",
+      "types": [
+        "novelty",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "新宿",
+      "venue": "の門出を華やかに彩りました",
+      "startDate": "2026-12-07",
+      "endDate": "2027-04-10",
+      "url": "https://prtimes.jp/main/html/rd/p/000000212.000005300.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/5300/212/5300-212-f2cfa9d890d069f4f543247c5ad15398-3781x2357.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "全国にエステティックサロンを展開するTBCグループ株式会社（本社：東京都新宿区／代表取締役：長田佳敏）のグループ会社である台湾SOCIÉ WORLDが展開するセカンドブランド、「S Bar by SOCIÉ」の第２号店「…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
       "id": "prt-ベースメイクブランド-vim-beauty-ィムビューティー-が-cosme-tokyoにて期間限定popupを開催-渋谷-2026-12-09",
       "title": "ベースメイクブランド「vim BEAUTY（ヴィムビューティー）」が、@cosme TOKYOにて期間限定POPUPを開催！",
       "brand": "株式会社Direct Tech",
@@ -231,6 +253,28 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "prt-前回大好評のpop-upが再び阪神梅田本店へ-服を着替えるように-ネイルも目元も-oui-nails-ピールオフマニキュア-と-1秒まつエク-が期間限定登場-渋",
+      "title": "前回大好評のPOP UPが再び阪神梅田本店へ！“服を着替えるように、ネイルも目元も。”「oui nails ピールオフマニキュア」と「1秒まつエク™」が期間限定登場",
+      "brand": "HISTORIC株式会社",
+      "types": [
+        "popup",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "渋谷",
+      "venue": "渋谷",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
+      "url": "https://prtimes.jp/main/html/rd/p/000000080.000031205.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/31205/80/31205-80-34add47f80ed5bc123ddfca5cdda467b-1080x1350.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "HISTORIC株式会社（東京オフィス：東京都渋谷区）は、2026年12月9日（水）から12月15日（火）まで、阪神梅田本店 2階 「C.CUBE（シーキューブ）」ビューティーイベントスペース1にて、ネイルブランド「ou…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-07T00:00:00.000Z"
     },
     {
       "id": "prt-韓国no-1-ダーマコスメブランド-aestura-ホリデー限定パッケージの世界観を楽しめるpop-up-storeを渋谷ロフトで開催2026年12月11日-金",
