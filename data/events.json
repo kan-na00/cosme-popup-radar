@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:23:50.919Z",
+  "updatedAt": "2026-12-09T06:22:41.150Z",
   "events": [
     {
       "id": "prt-共感型セレクトコスメショップ-ショップイン-アトレ中野店-2026年12月9日-水-中野駅直結-アトレ中野-にオープン-キャンメイク-フルラインナップコーナーを",
@@ -115,29 +115,6 @@
       "hasGift": true,
       "hasGame": true,
       "collectedAt": "2026-11-12T00:00:00.000Z"
-    },
-    {
-      "id": "prt-electron-伊勢丹新宿店にてpop-up-shop開催決定-イベント特別キットや限定販売アイテムも登場-新宿-2026-12-02",
-      "title": "〈ELECTRON〉伊勢丹新宿店にてPOP UP SHOP開催決定！イベント特別キットや限定販売アイテムも登場。",
-      "brand": "有限会社GM corporation",
-      "types": [
-        "popup",
-        "free_sample",
-        "novelty"
-      ],
-      "prefecture": "東京",
-      "area": "新宿",
-      "venue": "伊勢丹新宿店",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-08",
-      "url": "https://prtimes.jp/main/html/rd/p/000000240.000066044.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/66044/240/66044-240-d69fbdb797ffe0df94a905cedd1b165f-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "有限会社GMコーポレーション（本社：大阪市、代表取締役：辰巳祐子）は、2026年12月2日(水)～12月8日(火)の期間、伊勢丹新宿店 イセタン ビューティー アポセカリーにて「エレクトロンPOP UP SHOP」を開催…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": false,
-      "collectedAt": "2026-11-20T00:00:00.000Z"
     },
     {
       "id": "prt-damdam-日本の手仕事と香りの記憶を辿るギャラリーイベント-damdam-atelier-vol-9-を代-木八幡-sanva-refreshment-co",
@@ -277,6 +254,29 @@
       "collectedAt": "2026-12-07T00:00:00.000Z"
     },
     {
+      "id": "prt-一年頑張った自分へのご褒美や冬のギフトに-美容室発ヘア-スキンケアブランド-ennic-エニック-横浜髙島屋に期間限定ポップアップストア登場-横浜-2026-1",
+      "title": "一年頑張った自分へのご褒美や冬のギフトに　美容室発ヘア＆スキンケアブランド 「ennic（エニック）」横浜髙島屋に期間限定ポップアップストア登場",
+      "brand": "株式会社アルテジェネシス",
+      "types": [
+        "popup",
+        "free_sample",
+        "gift"
+      ],
+      "prefecture": "神奈川",
+      "area": "横浜",
+      "venue": "横浜髙島屋4階「ベルサンパティック」店",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
+      "url": "https://prtimes.jp/main/html/rd/p/000000410.000049680.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/49680/410/49680-410-21b99ee7c8208142a7d2afdc9e7557cf-1742x1000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "美容室チェーンを約390店舗展開する株式会社アルテジェネシス（横浜市中区/代表取締役社長 吉村 栄義）は、ヘアケア＆スキンケアブランド「ennic（以下、エニック）」のポップアップストアを、横浜髙島屋4階「ベルサンパティ…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
       "id": "prt-韓国no-1-ダーマコスメブランド-aestura-ホリデー限定パッケージの世界観を楽しめるpop-up-storeを渋谷ロフトで開催2026年12月11日-金",
       "title": "韓国NO.1*ダーマコスメブランド「AESTURA」ホリデー限定パッケージの世界観を楽しめるPOP UP STOREを渋谷ロフトで開催2026年12月11日（金）～12月26日（土）期間限定オープン",
       "brand": "アモーレパシフィックジャパン株式会社",
@@ -302,6 +302,55 @@
       "collectedAt": "2026-12-04T00:00:00.000Z"
     },
     {
+      "id": "prt-韓国発スキンケアブランド-dr-reju-all-薬-マツモトキヨシ渋谷-池袋の3店舗にてpopupイベントを開催-渋谷-2026-12-16",
+      "title": "韓国発スキンケアブランド「Dr.Reju-All」薬 マツモトキヨシ渋谷・池袋の3店舗にてPOPUPイベントを開催",
+      "brand": "株式会社サン・スマイル",
+      "types": [
+        "popup",
+        "free_sample",
+        "novelty",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "渋谷",
+      "venue": "にて順次開催いたします",
+      "startDate": "2026-12-16",
+      "endDate": "2027-01-18",
+      "url": "https://prtimes.jp/main/html/rd/p/000000511.000012773.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/12773/511/12773-511-6ff1c3d27e14340567130935b2a6c9fd-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "株式会社サン・スマイル（本社：東京都港区、代表取締役社長：田中徳也）は、日本国内のオフライン 流通における総代理店を務める韓国発のスキンケアブランド「Dr.Reju-All（ドクターリジュオール）」のPOPUPイベントを…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "prt-冬のソウルを旅するpop-up-store-seoul-in-the-hankyu-by-amorepacific-を12月16日-水-から10日間限定で開催-",
+      "title": "冬のソウルを旅するPOP UP STORE「SEOUL IN THE HANKYU by AMOREPACIFIC」を12月16日（水）から10日間限定で開催",
+      "brand": "アモーレパシフィックジャパン株式会社",
+      "types": [
+        "popup",
+        "free_sample",
+        "minigame",
+        "gift",
+        "workshop"
+      ],
+      "prefecture": "東京",
+      "area": "渋谷",
+      "venue": "のロフトで開催した『SEOUL IN THE LOFT by AMOREPACIFIC』",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-25",
+      "url": "https://prtimes.jp/main/html/rd/p/000000032.000121471.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/121471/32/121471-32-c23d5db4d56eb9f65c590c830a194c79-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "韓国化粧品業界のリーディングカンパニーであるアモーレパシフィックの日本法人、アモーレパシフィックジャパン株式会社（所在地：東京都渋谷区、代表：羅政均）は、2026年12月16日（水）から25日（金）までの10日間、阪急う…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": true,
+      "collectedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
       "id": "prt-毎年人気の福袋企画や-新春セールを実施-六本木ヒルズのお正月2027-開催-六本木-2026-12-28",
       "title": "毎年人気の福袋企画や、新春セールを実施「六本木ヒルズのお正月2027」開催",
       "brand": "森ビル株式会社",
@@ -322,6 +371,30 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "prt-2月7日-広島開催-肌診断-美容医療-ドクターズコスメを一度に体験-聖心美容クリニック主催-beauty-circle-第2回開催決定-鎌倉-2027-02-0",
+      "title": "【2月7日・広島開催】肌診断・美容医療・ドクターズコスメを一度に体験！聖心美容クリニック主催「Beauty Circle」第2回開催決定",
+      "brand": "医療法人社団美翔会",
+      "types": [
+        "free_sample",
+        "novelty",
+        "gift",
+        "workshop"
+      ],
+      "prefecture": "神奈川",
+      "area": "鎌倉",
+      "venue": "には21の美容関連企業が集結し",
+      "startDate": "2027-02-07",
+      "endDate": "2027-02-07",
+      "url": "https://prtimes.jp/main/html/rd/p/000000138.000043191.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/43191/138/43191-138-0274a82318702b5ccd65453f1c896b00-1398x660.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "「とことん真面目に、美容医療。」を掲げる聖心美容クリニックは、2027年2月7日（日）、広島コンベンションホールにて、美容好きのための体験型イベント「第2回 Beauty Circle by 聖心美容クリニック in 広…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-09T00:00:00.000Z"
     },
     {
       "id": "prt-the-japan-beauty-runway-2027年4月24日-東京国際フォーラムで開催美容-ファッション-ダンスが融合-jbr-official-mod",
