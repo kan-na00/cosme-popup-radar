@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T09:49:22.687Z",
+  "updatedAt": "2026-12-15T15:54:28.885Z",
   "events": [
     {
       "id": "prt-共感型セレクトコスメショップ-ショップイン-アトレ中野店-2026年12月9日-水-中野駅直結-アトレ中野-にオープン-キャンメイク-フルラインナップコーナーを",
@@ -257,6 +257,28 @@
       "collectedAt": "2026-12-10T00:00:00.000Z"
     },
     {
+      "id": "prt-プレミアムビューティーブランド-d-alba-がmercedes-benz-studio-tokyoでの期間限定popupを開催-表参道-2026-12-11",
+      "title": "プレミアムビューティーブランド「d’Alba」がMercedes-Benz STUDIO TOKYOでの期間限定POPUPを開催",
+      "brand": "ｄ’Alba Global Co., Ltd.",
+      "types": [
+        "popup",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "表参道",
+      "venue": "内の洗練されたインテリアのデザインと",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-11",
+      "url": "https://prtimes.jp/main/html/rd/p/000000033.000125824.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/125824/33/125824-33-bbbe4178438df1e9e59904d19e638ba2-1800x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "d’Alba Global Co., Ltd.が展開するプレミアム・ヴィーガン・ビューティーブランド、ダルバ（d’Alba）は、2026年12月11日から2027年1月11日までの期間、東京・表参道の「Mercedes-…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
       "id": "prt-韓国発スキンケアブランド-dr-reju-all-薬-マツモトキヨシ渋谷-池袋の3店舗にてpopupイベントを開催-渋谷-2026-12-16",
       "title": "韓国発スキンケアブランド「Dr.Reju-All」薬 マツモトキヨシ渋谷・池袋の3店舗にてPOPUPイベントを開催",
       "brand": "株式会社サン・スマイル",
@@ -304,6 +326,30 @@
       "hasGift": true,
       "hasGame": true,
       "collectedAt": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "id": "prt-累計84万部突破-宝島社発ビューティブランド-brilmy-ハローキティ-コラボ第6弾-12-18発売-新宿-2026-12-18",
+      "title": "【累計84万部突破！】宝島社発ビューティブランド「BRILMY」“ハローキティ”コラボ第6弾 12/18発売",
+      "brand": "株式会社　宝島社",
+      "types": [
+        "popup",
+        "free_sample",
+        "novelty",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "新宿",
+      "venue": "新宿",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-25",
+      "url": "https://prtimes.jp/main/html/rd/p/000002559.000005069.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/5069/2559/5069-2559-b24a9b0aab5bc4840d71aed855587be1-2160x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "宝島社のズボラなコスメオタク編集者が立ち上げたビューティブランド「BRILMY（ブリルミー）」より、ハローキティとコラボレーションした新作アイテムを、2026年12月18日（金）に発売します。 コラボ第6弾となる今回は、…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "prt-毎年人気の福袋企画や-新春セールを実施-六本木ヒルズのお正月2027-開催-六本木-2026-12-28",
