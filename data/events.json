@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:11:33.432Z",
+  "updatedAt": "2026-12-19T01:00:00.463Z",
   "events": [
     {
       "id": "prt-共感型セレクトコスメショップ-ショップイン-アトレ中野店-2026年12月9日-水-中野駅直結-アトレ中野-にオープン-キャンメイク-フルラインナップコーナーを",
@@ -185,6 +185,27 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "id": "prt-伊勢丹新宿店で選ぶクリスマスギフト-美容ギフトにおすすめの-sinn-puret-がホリデーイベントを開催-新宿-2026-12-14",
+      "title": "伊勢丹新宿店で選ぶクリスマスギフト。美容ギフトにおすすめの「SINN PURETÉ」がホリデーイベントを開催！",
+      "brand": "株式会社JIMOS",
+      "types": [
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "新宿",
+      "venue": "SINN PURETÉ",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-25",
+      "url": "https://prtimes.jp/main/html/rd/p/000000411.000056376.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/56376/411/56376-411-357f831a613153be1ded05be348118a6-3000x2000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "香りと美容を通じて日常に特別な体験を届けるビューティーブランド『SINN PURETÉ（シン ピュルテ）』（製販元：株式会社アナイスカンパニー 東京都渋谷区、発売元：株式会社JIMOS 福岡県福岡市）は、2026年12月…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-18T00:00:00.000Z"
     },
     {
       "id": "prt-韓国発スキンケアブランド-dr-reju-all-薬-マツモトキヨシ渋谷-池袋の3店舗にてpopupイベントを開催-渋谷-2026-12-16",
