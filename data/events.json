@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:24:41.236Z",
+  "updatedAt": "2026-12-21T00:53:46.000Z",
   "events": [
     {
       "id": "prt-共感型セレクトコスメショップ-ショップイン-アトレ中野店-2026年12月9日-水-中野駅直結-アトレ中野-にオープン-キャンメイク-フルラインナップコーナーを",
@@ -140,29 +140,6 @@
       "hasGift": true,
       "hasGame": true,
       "collectedAt": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "id": "prt-12月11日-金-より開催-ヘアケアブランド-froffy-がamazing-coffee-aichi-nagoyaにて期間限定pop-up-storeを開催-",
-      "title": "【12月11日（金）より開催】ヘアケアブランド「Froffy」がAMAZING COFFEE AICHI NAGOYAにて期間限定POP UP STOREを開催！",
-      "brand": "株式会社BeBlock",
-      "types": [
-        "popup",
-        "free_sample",
-        "novelty"
-      ],
-      "prefecture": "東京",
-      "area": "丸の内",
-      "venue": "丸の内",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-20",
-      "url": "https://prtimes.jp/main/html/rd/p/000000086.000049377.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/49377/86/49377-86-40893e2ddcc7154e7e5950b77b09910c-1200x675.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "株式会社BeBlockが展開するヘアケアブランド「Froffy（フロフィー）」は、2026年12月11日（金）から12月20日（日）までの10日間、AMAZING COFFEE AICHI NAGOYAにて期間限定POP…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": false,
-      "collectedAt": "2026-12-10T00:00:00.000Z"
     },
     {
       "id": "prt-プレミアムビューティーブランド-d-alba-がmercedes-benz-studio-tokyoでの期間限定popupを開催-表参道-2026-12-11",
