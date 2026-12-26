@@ -1,50 +1,6 @@
 {
-  "updatedAt": "2026-12-25T02:07:20.400Z",
+  "updatedAt": "2026-12-26T02:00:40.465Z",
   "events": [
-    {
-      "id": "prt-共感型セレクトコスメショップ-ショップイン-アトレ中野店-2026年12月9日-水-中野駅直結-アトレ中野-にオープン-キャンメイク-フルラインナップコーナーを",
-      "title": "共感型セレクトコスメショップ「ショップイン アトレ中野店」2026年12月9日（水）中野駅直結「アトレ中野」にオープン！「キャンメイク」フルラインナップコーナーを常設&オープン記念キャンペーンを実施",
-      "brand": "株式会社東京ドーム",
-      "types": [
-        "free_sample",
-        "novelty",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "恵比寿",
-      "venue": "を目指します",
-      "startDate": "2026-11-06",
-      "endDate": "2026-12-25",
-      "url": "https://prtimes.jp/main/html/rd/p/000000532.000077656.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/77656/532/77656-532-1400491386d44eef93df3284d6dc0cdf-3840x2160.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "株式会社東京ドーム（本社：東京都文京区、代表取締役社長：斎藤 裕）の流通事業として、関東・関西の都市型ショッピングセンターを中心に展開するセレクトコスメショップ「shop in（ショップイン）」は、2026年12月9日（…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": false,
-      "collectedAt": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "id": "prt-木漏れ日をイメージした温かい光に包まれる-クリスマス-エリア-が初登場ラグジュアリーホテルのクリスマスホリデー-六本木-2026-11-07",
-      "title": "木漏れ日をイメージした温かい光に包まれる「クリスマス エリア」が初登場ラグジュアリーホテルのクリスマスホリデー",
-      "brand": "グランド ハイアット 東京",
-      "types": [
-        "popup"
-      ],
-      "prefecture": "東京",
-      "area": "六本木",
-      "venue": "1階ロビーエリア 点灯時間： 7:00～23:00 ◆サンタクロース グリーティング 実",
-      "startDate": "2026-11-07",
-      "endDate": "2026-12-25",
-      "url": "https://prtimes.jp/main/html/rd/p/000000397.000030821.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/30821/397/30821-397-bbfc23c4ea0d0d59fe92bd51e78b8b9f-1536x1024.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "都会の喧騒にそびえ立つダイナミックなラグジュアリーホテル、グランド ハイアット 東京（東京都港区、総支配人： マイケル ゴールデン）は、2026年のホリデーシーズンのテーマを「The Beauty of Together…",
-      "freeSample": false,
-      "hasGift": false,
-      "hasGame": false,
-      "collectedAt": "2026-11-05T00:00:00.000Z"
-    },
     {
       "id": "prt-spa-laqua-スパ-ラクーア-wonjungyo-ウォンジョンヨ-きらめくクリスマスに-コラボイベント開催-ヘアもメイクも楽しむ-特別な美容体験をお届け-",
       "title": "Spa LaQua（スパ ラクーア）× Wonjungyo（ウォンジョンヨ）きらめくクリスマスに。コラボイベント開催！ヘアもメイクも楽しむ、特別な美容体験をお届け。",
@@ -164,27 +120,6 @@
       "collectedAt": "2026-12-15T00:00:00.000Z"
     },
     {
-      "id": "prt-伊勢丹新宿店で選ぶクリスマスギフト-美容ギフトにおすすめの-sinn-puret-がホリデーイベントを開催-新宿-2026-12-14",
-      "title": "伊勢丹新宿店で選ぶクリスマスギフト。美容ギフトにおすすめの「SINN PURETÉ」がホリデーイベントを開催！",
-      "brand": "株式会社JIMOS",
-      "types": [
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "新宿",
-      "venue": "SINN PURETÉ",
-      "startDate": "2026-12-14",
-      "endDate": "2026-12-25",
-      "url": "https://prtimes.jp/main/html/rd/p/000000411.000056376.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/56376/411/56376-411-357f831a613153be1ded05be348118a6-3000x2000.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "香りと美容を通じて日常に特別な体験を届けるビューティーブランド『SINN PURETÉ（シン ピュルテ）』（製販元：株式会社アナイスカンパニー 東京都渋谷区、発売元：株式会社JIMOS 福岡県福岡市）は、2026年12月…",
-      "freeSample": false,
-      "hasGift": true,
-      "hasGame": false,
-      "collectedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
       "id": "prt-韓国発スキンケアブランド-dr-reju-all-薬-マツモトキヨシ渋谷-池袋の3店舗にてpopupイベントを開催-渋谷-2026-12-16",
       "title": "韓国発スキンケアブランド「Dr.Reju-All」薬 マツモトキヨシ渋谷・池袋の3店舗にてPOPUPイベントを開催",
       "brand": "株式会社サン・スマイル",
@@ -209,55 +144,6 @@
       "collectedAt": "2026-12-09T00:00:00.000Z"
     },
     {
-      "id": "prt-冬のソウルを旅するpop-up-store-seoul-in-the-hankyu-by-amorepacific-を12月16日-水-から10日間限定で開催-",
-      "title": "冬のソウルを旅するPOP UP STORE「SEOUL IN THE HANKYU by AMOREPACIFIC」を12月16日（水）から10日間限定で開催",
-      "brand": "アモーレパシフィックジャパン株式会社",
-      "types": [
-        "popup",
-        "free_sample",
-        "minigame",
-        "gift",
-        "workshop"
-      ],
-      "prefecture": "東京",
-      "area": "渋谷",
-      "venue": "のロフトで開催した『SEOUL IN THE LOFT by AMOREPACIFIC』",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-25",
-      "url": "https://prtimes.jp/main/html/rd/p/000000032.000121471.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/121471/32/121471-32-c23d5db4d56eb9f65c590c830a194c79-1920x1280.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "韓国化粧品業界のリーディングカンパニーであるアモーレパシフィックの日本法人、アモーレパシフィックジャパン株式会社（所在地：東京都渋谷区、代表：羅政均）は、2026年12月16日（水）から25日（金）までの10日間、阪急う…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": true,
-      "collectedAt": "2026-12-09T00:00:00.000Z"
-    },
-    {
-      "id": "prt-累計84万部突破-宝島社発ビューティブランド-brilmy-ハローキティ-コラボ第6弾-12-18発売-新宿-2026-12-18",
-      "title": "【累計84万部突破！】宝島社発ビューティブランド「BRILMY」“ハローキティ”コラボ第6弾 12/18発売",
-      "brand": "株式会社　宝島社",
-      "types": [
-        "popup",
-        "free_sample",
-        "novelty",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "新宿",
-      "venue": "新宿",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-25",
-      "url": "https://prtimes.jp/main/html/rd/p/000002559.000005069.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/5069/2559/5069-2559-b24a9b0aab5bc4840d71aed855587be1-2160x2700.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "宝島社のズボラなコスメオタク編集者が立ち上げたビューティブランド「BRILMY（ブリルミー）」より、ハローキティとコラボレーションした新作アイテムを、2026年12月18日（金）に発売します。 コラボ第6弾となる今回は、…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": false,
-      "collectedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
       "id": "prt-毎年人気の福袋企画や-新春セールを実施-六本木ヒルズのお正月2027-開催-六本木-2026-12-28",
       "title": "毎年人気の福袋企画や、新春セールを実施「六本木ヒルズのお正月2027」開催",
       "brand": "森ビル株式会社",
@@ -278,6 +164,48 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "prt-nct-jnjm出演-開催迫る-k-at-walk-2027-in-japan-nctのステージ衣装特別展示-会場限定photoismも登場-横浜-2027-0",
+      "title": "【NCT JNJM出演】開催迫る「K.at Walk 2027 in Japan」！NCTのステージ衣装特別展示＆会場限定PHOTOISMも登場！",
+      "brand": "株式会社STONE.B",
+      "types": [
+        "gift"
+      ],
+      "prefecture": "神奈川",
+      "area": "横浜",
+      "venue": "ならではのコンテンツもお楽しみいただけます",
+      "startDate": "2027-01-10",
+      "endDate": "2027-01-10",
+      "url": "https://prtimes.jp/main/html/rd/p/000000291.000070961.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/70961/291/70961-291-2f00ae1fb07bad9a2ad83c334ce7a0e1-640x360.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "2027年1月10日（日）、パシフィコ横浜にて開催される韓国カルチャー融合イベント「K.at Walk 2027 in Japan」 NCTのJENO（ジェノ）とJAEMIN（ジェミン）によるユニット「NCT JNJM」…",
+      "freeSample": false,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "prt-捨てる-から-巡らせる-へ-コスメのサステナブルな活用を追求する-コスメリゴランドストア-supported-by-cosme-kitchen-が全35ブランド",
+      "title": "「捨てる」から「巡らせる」へ コスメのサステナブルな活用を追求する「コスメリゴランドストア supported by Cosme Kitchen」が全35ブランドに規模を拡大してルミネ新宿で開催",
+      "brand": "株式会社マッシュホールディングス",
+      "types": [
+        "popup"
+      ],
+      "prefecture": "東京",
+      "area": "新宿",
+      "venue": "ルミネ新宿 ルミネ1 2F 「Gallery1」 「コスメリゴランドストア suppor",
+      "startDate": "2027-01-15",
+      "endDate": "2027-01-15",
+      "url": "https://prtimes.jp/main/html/rd/p/000004729.000018505.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/18505/4729/18505-4729-207642c119da05a7772bef0f42527623-1080x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "株式会社マッシュビューティーラボ（東京都千代田区/代表取締役社長 豊山YAMU陽子）が運営するナチュラル＆オーガニックのセレクトショップ「Cosme Kitchen（コスメキッチン）」は、株式会社ルミネ、サステナブルコス…",
+      "freeSample": false,
+      "hasGift": false,
+      "hasGame": false,
+      "collectedAt": "2026-12-25T00:00:00.000Z"
     },
     {
       "id": "prt-2月7日-広島開催-肌診断-美容医療-ドクターズコスメを一度に体験-聖心美容クリニック主催-beauty-circle-第2回開催決定-鎌倉-2027-02-0",
