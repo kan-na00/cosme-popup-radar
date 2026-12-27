@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:00:40.465Z",
+  "updatedAt": "2026-12-27T01:09:34.605Z",
   "events": [
     {
       "id": "prt-spa-laqua-スパ-ラクーア-wonjungyo-ウォンジョンヨ-きらめくクリスマスに-コラボイベント開催-ヘアもメイクも楽しむ-特別な美容体験をお届け-",
@@ -46,56 +46,6 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-12-08T00:00:00.000Z"
-    },
-    {
-      "id": "prt-韓国コスメが大集合-メイクアップからスキンケアまで幅広く展開するgoodai-global-japanが-ブランド合同popupを原宿で開催-12月9日-水-2",
-      "title": "韓国コスメが大集合！メイクアップからスキンケアまで幅広く展開するGoodai Global Japanが、ブランド合同POPUPを原宿で開催！12月9日（水）～26日（土）",
-      "brand": "株式会社Goodai Global Japan",
-      "types": [
-        "popup",
-        "free_sample",
-        "minigame",
-        "novelty",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "原宿",
-      "venue": "内にはクレーンゲームや巨大ピンボールなど",
-      "startDate": "2026-12-09",
-      "endDate": "2026-12-26",
-      "url": "https://prtimes.jp/main/html/rd/p/000000090.000127171.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/127171/90/127171-90-ca5727c15dd931055ece8c50971424d7-3900x3478.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "株式会社Goodai Global Japan（本社：東京都港区、代表取締役社長：呉 東勲）は、2026年12月9日（水）から26日（土）までの18日間、Qoo10 MEGA POPUP常設館（クレインズ6142）におい…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": true,
-      "collectedAt": "2026-11-23T00:00:00.000Z"
-    },
-    {
-      "id": "prt-韓国no-1-ダーマコスメブランド-aestura-ホリデー限定パッケージの世界観を楽しめるpop-up-storeを渋谷ロフトで開催2026年12月11日-金",
-      "title": "韓国NO.1*ダーマコスメブランド「AESTURA」ホリデー限定パッケージの世界観を楽しめるPOP UP STOREを渋谷ロフトで開催2026年12月11日（金）～12月26日（土）期間限定オープン",
-      "brand": "アモーレパシフィックジャパン株式会社",
-      "types": [
-        "popup",
-        "free_sample",
-        "minigame",
-        "novelty",
-        "gift"
-      ],
-      "prefecture": "東京",
-      "area": "渋谷",
-      "venue": "渋谷ロフト店",
-      "startDate": "2026-12-11",
-      "endDate": "2026-12-26",
-      "url": "https://prtimes.jp/main/html/rd/p/000000050.000119328.html",
-      "image": "https://prcdn.freetls.fastly.net/release_image/119328/50/119328-50-b06c4bdb488bc1ddc02eb98d1a5955a0-754x422.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-      "source": "PR TIMES",
-      "description": "アモーレパシフィックジャパン株式会社（所在地：東京都渋谷区）が展開する、韓国No.1*ダーマコスメブランド「AESTURA」は、2026年12月11日（金）から12月26日（土）までの期間、渋谷ロフト2階にてPOP UP…",
-      "freeSample": true,
-      "hasGift": true,
-      "hasGame": true,
-      "collectedAt": "2026-12-04T00:00:00.000Z"
     },
     {
       "id": "prt-プレミアムビューティーブランド-d-alba-がmercedes-benz-studio-tokyoでの期間限定popupを開催-表参道-2026-12-11",
