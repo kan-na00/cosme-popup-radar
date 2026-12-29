@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:56:05.242Z",
+  "updatedAt": "2026-12-29T04:07:20.500Z",
   "events": [
     {
       "id": "prt-tbcグループのグループ会社である台湾soci-worldが台北市に-s-bar-by-soci-第2号店を-2026年12月7日-オープン-新宿-2026-1",
@@ -92,6 +92,31 @@
       "collectedAt": "2026-12-04T00:00:00.000Z"
     },
     {
+      "id": "prt-キャンメイク-新宿マルイ-本館b1f-plaza-tokyo-新宿店-にてとびきりの-かわいい-に出会えるpopup-storeを開催-2027年1月5日-火-",
+      "title": "【キャンメイク】新宿マルイ 本館B1F「PLAZA TOKYO+ 新宿店」にてとびきりの“かわいい！”に出会えるPOPUP STOREを開催！2027年1月5日（火）～1月17日（日）",
+      "brand": "株式会社 井田ラボラトリーズ",
+      "types": [
+        "popup",
+        "free_sample",
+        "novelty",
+        "gift",
+        "workshop"
+      ],
+      "prefecture": "東京",
+      "area": "新宿",
+      "venue": "イメージ 株式会社井田ラボラトリーズ",
+      "startDate": "2027-01-05",
+      "endDate": "2027-01-17",
+      "url": "https://prtimes.jp/main/html/rd/p/000000280.000019685.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/19685/280/19685-280-912f38eb45470773b3970fac26cefb1b-1920x1300.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "※会場イメージ 株式会社井田ラボラトリーズ（本部：東京都千代田区、代表取締役社長：井田 仁祥）のメイクアップブランド「キャンメイク」は、 2027年1月5日（火）～1月17日（日）の期間、「PLAZA TOKYO+ 新宿…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": false,
+      "collectedAt": "2026-12-29T00:00:00.000Z"
+    },
+    {
       "id": "prt-nct-jnjm出演-開催迫る-k-at-walk-2027-in-japan-nctのステージ衣装特別展示-会場限定photoismも登場-横浜-2027-0",
       "title": "【NCT JNJM出演】開催迫る「K.at Walk 2027 in Japan」！NCTのステージ衣装特別展示＆会場限定PHOTOISMも登場！",
       "brand": "株式会社STONE.B",
@@ -132,6 +157,28 @@
       "hasGift": false,
       "hasGame": false,
       "collectedAt": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "id": "prt-200種類のパーツから自分だけのヘアアイテムを作ろう-panasonic-beauty-omotesando-meets-atelier-button-コラボレ",
+      "title": "200種類のパーツから自分だけのヘアアイテムを作ろう！Panasonic Beauty OMOTESANDO meets「atelier button」コラボレーションイベント開催",
+      "brand": "パナソニック株式会社",
+      "types": [
+        "free_sample",
+        "workshop"
+      ],
+      "prefecture": "東京",
+      "area": "表参道",
+      "venue": "表参道",
+      "startDate": "2027-01-16",
+      "endDate": "2027-01-16",
+      "url": "https://prtimes.jp/main/html/rd/p/000000043.000163417.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/163417/43/163417-43-1bdcfafff8976ab123f20a1898967853-2160x2700.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "パナソニック株式会社（以下、パナソニック）は、美容アイテムを体感できる拠点「Panasonic Beauty OMOTESANDO」にて、2027年1月16日（土）・17日（日）の2日間、「atelier button」…",
+      "freeSample": true,
+      "hasGift": false,
+      "hasGame": false,
+      "collectedAt": "2026-12-28T00:00:00.000Z"
     },
     {
       "id": "prt-2月7日-広島開催-肌診断-美容医療-ドクターズコスメを一度に体験-聖心美容クリニック主催-beauty-circle-第2回開催決定-鎌倉-2027-02-0",
