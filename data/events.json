@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T02:07:02.477Z",
+  "updatedAt": "2027-01-01T02:23:24.842Z",
   "events": [
     {
       "id": "prt-tbcグループのグループ会社である台湾soci-worldが台北市に-s-bar-by-soci-第2号店を-2026年12月7日-オープン-新宿-2026-1",
@@ -90,6 +90,29 @@
       "hasGift": true,
       "hasGame": false,
       "collectedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "prt-ランコム-2027年の幕開けを祝う-ニューイヤー-ビューティー-フォーチューン-を全国百貨店カウンターにて開催-期間限定-2027年1月1日-金-1月24日-日",
+      "title": "【ランコム】2027年の幕開けを祝う「ニューイヤー ビューティー フォーチューン」を全国百貨店カウンターにて開催。期間限定：2027年1月1日(金)～1月24日(日)",
+      "brand": "日本ロレアル株式会社",
+      "types": [
+        "free_sample",
+        "minigame",
+        "gift"
+      ],
+      "prefecture": "東京",
+      "area": "新宿",
+      "venue": "全国百貨店 ランコムカウンター",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-24",
+      "url": "https://prtimes.jp/main/html/rd/p/000000352.000012459.html",
+      "image": "https://prcdn.freetls.fastly.net/release_image/12459/352/12459-352-20f2618d124d0420ea9c4f52b66dac69-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+      "source": "PR TIMES",
+      "description": "「ランコム」ニューイヤー ビューティー フォーチューン 期間：2027年1月1日(金)～1月24日(日)実施店舗：全国百貨店 ランコムカウンター （※百貨店ごとに年始の営業日・営業時間が異なります） 新しい年、美しさはさ…",
+      "freeSample": true,
+      "hasGift": true,
+      "hasGame": true,
+      "collectedAt": "2027-01-01T00:00:00.000Z"
     },
     {
       "id": "prt-キャンメイク-新宿マルイ-本館b1f-plaza-tokyo-新宿店-にてとびきりの-かわいい-に出会えるpopup-storeを開催-2027年1月5日-火-",
